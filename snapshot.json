@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "runAt": "2026-11-30T03:37:26.026Z",
+  "runAt": "2026-11-30T15:54:08.771Z",
   "sources": [
     {
       "source": "BOE 2026-11-30",
-      "documents": [],
-      "reliable": false
+      "reliable": true,
+      "documents": []
     },
     {
       "source": "BOC 2026-11-30",
