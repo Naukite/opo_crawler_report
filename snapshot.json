@@ -1,37 +1,21 @@
 {
   "version": 2,
-  "runAt": "2026-12-01T07:07:43.634Z",
+  "runAt": "2026-12-02T04:48:11.944Z",
   "sources": [
     {
-      "source": "BOE 2026-12-01",
-      "reliable": true,
-      "documents": [
-        {
-          "id": "c83c3920f4b401727e4d1fce4f1a31599758e7061f19555a51d8fed13f0ba5b8",
-          "title": "Resolución 430/38470/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para el ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Técnico/a Titulado Medio en Informática, de Técnico/a Titulado Medio Prevención de Riesgos Laborales Nivel Superior, de Técnico/a Titulado Medio, de Trabajador/a Social, de Cocinero/a, de Controlador/a de Suministros, de Técnico/a Especialista de Sistemas y Tecnologías de la Información, de Técnico/a Superior Oficios, y de Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
-          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208"
-        },
-        {
-          "id": "9454f08408d1dc5306958b2fa3037aee47d45e2c6d8c25f2be43d7bfdf616631",
-          "title": "Resolución 430/38471/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Calefactor/a, de Carpintero/a, de Electricista, de Fontanero/a, de Grupo Auxiliar de la Función Administrativa, de Pintor/a, de Técnico/a Auxiliar de Sistemas y Tecnologías de la Información, de Técnico/a en Alojamiento, de Telefonista, de Celador/a, de Lavandero/a, de Limpiador/a, de Peón/a, de Pinche y de Planchador/a en la Red Sanitaria Militar.",
-          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209"
-        },
-        {
-          "id": "b6e0d984d7004cc462b1b8a2e9299d807479ba318ff0124319a493af31e3e197",
-          "title": "Resolución 430/38472/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para ingreso, por promoción interna, a la condición de personal estatutario fijo en plazas de Grupo Auxiliar de la Función Administrativa, de Técnico/a Auxiliar de Sistemas y Tecnologías de la Información, de Lavandero/a, de Limpiador/a, de Planchador/a, de Peón/a y de Pinche en la Red Sanitaria Militar.",
-          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210"
-        }
-      ]
+      "source": "BOE 2026-12-02",
+      "documents": [],
+      "reliable": false
     },
     {
-      "source": "BOC 2026-12-01",
+      "source": "BOC 2026-12-02",
       "reliable": true,
       "documents": []
     },
     {
-      "source": "BOP Santa Cruz 2026-12-01",
-      "documents": [],
-      "reliable": false
+      "source": "BOP Santa Cruz 2026-12-02",
+      "reliable": true,
+      "documents": []
     },
     {
       "source": "Cabildo Insular de Tenerife",
@@ -261,6 +245,11 @@
       "source": "Santa Cruz de Tenerife",
       "reliable": true,
       "documents": [
+        {
+          "id": "9bb3e1affc55fc55557a879c36d438e16d2b7cb6fd915e803030a91b8f6589ca",
+          "title": "Proceso selectivo para la configuración de una Lista de Reserva de Ingeniero/a Informático/a, perteneciente a la Escala de Administración Especial, Subescala Técnica, Clase de Técnico/a Superior, Grupo de clasificación profesional A, Subgrupo A1, para el nombramiento como funcionarios/as interinos/as, ante razones expresamente justificadas de necesidad y urgencia",
+          "url": "https://sede.santacruzdetenerife.es/sede/publicaciones/empleo-publico/o628"
+        },
         {
           "id": "a0047485154100a2611aa55170d418a2f194f0a1bb2ca324f6b029235c609e7a",
           "title": "Proceso selectivo para la configuración de una Lista de Reserva de Ingeniero/a Informático/a, perteneciente a la Escala de Administración Especial, Subescala Técnica, Clase de Técnico/a Superior, Grupo de clasificación profesional A, Subgrupo A1, para el nombramiento como funcionarios/as interinos/as, ante razones expresamente justificadas de necesidad y urgencia",
