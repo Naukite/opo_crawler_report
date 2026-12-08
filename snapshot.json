@@ -1,27 +1,21 @@
 {
   "version": 2,
-  "runAt": "2026-12-07T15:53:49.529Z",
+  "runAt": "2026-12-08T05:16:43.748Z",
   "sources": [
     {
-      "source": "BOE 2026-12-07",
-      "reliable": true,
-      "documents": [
-        {
-          "id": "9f52ac9fb2dfe826eb9a11ebfeff8b0af98cd7b3e77774a74a51b276df7de975",
-          "title": "Resolución de 30 de noviembre de 2026, de la Universidad de Zaragoza, por la que se publica la rectificación del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Técnicos Superiores de Informática.",
-          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25696"
-        }
-      ]
+      "source": "BOE 2026-12-08",
+      "documents": [],
+      "reliable": false
     },
     {
-      "source": "BOC 2026-12-07",
+      "source": "BOC 2026-12-08",
       "reliable": true,
       "documents": []
     },
     {
-      "source": "BOP Santa Cruz 2026-12-07",
-      "reliable": true,
-      "documents": []
+      "source": "BOP Santa Cruz 2026-12-08",
+      "documents": [],
+      "reliable": false
     },
     {
       "source": "Cabildo Insular de Tenerife",
