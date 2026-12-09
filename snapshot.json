@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "runAt": "2026-12-08T16:59:12.565Z",
+  "runAt": "2026-12-09T02:50:19.192Z",
   "sources": [
     {
-      "source": "BOE 2026-12-08",
-      "reliable": true,
-      "documents": []
-    },
-    {
-      "source": "BOC 2026-12-08",
-      "reliable": true,
-      "documents": []
-    },
-    {
-      "source": "BOP Santa Cruz 2026-12-08",
+      "source": "BOE 2026-12-09",
       "documents": [],
       "reliable": false
+    },
+    {
+      "source": "BOC 2026-12-09",
+      "reliable": true,
+      "documents": []
+    },
+    {
+      "source": "BOP Santa Cruz 2026-12-09",
+      "reliable": true,
+      "documents": []
     },
     {
       "source": "Cabildo Insular de Tenerife",
