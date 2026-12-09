@@ -1,11 +1,17 @@
 {
   "version": 2,
-  "runAt": "2026-12-09T02:50:19.192Z",
+  "runAt": "2026-12-09T17:06:19.254Z",
   "sources": [
     {
       "source": "BOE 2026-12-09",
-      "documents": [],
-      "reliable": false
+      "reliable": true,
+      "documents": [
+        {
+          "id": "a118e7fa65557bef8b35f6272ede70449f778db93100c239b21bc6e9c3f423a7",
+          "title": "Resolución de 26 de noviembre de 2026, de la Universidad de Málaga, por la que se publica la modificación del plan de estudios de Máster Universitario en Ingeniería Informática.",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25934"
+        }
+      ]
     },
     {
       "source": "BOC 2026-12-09",
