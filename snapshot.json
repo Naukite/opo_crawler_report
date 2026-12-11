@@ -1,27 +1,21 @@
 {
   "version": 2,
-  "runAt": "2026-12-10T07:02:17.939Z",
+  "runAt": "2026-12-11T00:27:26.007Z",
   "sources": [
     {
-      "source": "BOE 2026-12-10",
-      "reliable": true,
-      "documents": [
-        {
-          "id": "f4f273e941d173fa1c5e7f5d50711a196a2382d974938a663f969e0325d00699",
-          "title": "Resolución de 30 de octubre de 2026, de la Universidad Europea de Valencia, por la que se publica el plan de estudios de Graduado o Graduada en Ingeniería Informática.",
-          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26006"
-        }
-      ]
+      "source": "BOE 2026-12-11",
+      "documents": [],
+      "reliable": false
     },
     {
-      "source": "BOC 2026-12-10",
+      "source": "BOC 2026-12-11",
       "reliable": true,
       "documents": []
     },
     {
-      "source": "BOP Santa Cruz 2026-12-10",
-      "documents": [],
-      "reliable": false
+      "source": "BOP Santa Cruz 2026-12-11",
+      "reliable": true,
+      "documents": []
     },
     {
       "source": "Cabildo Insular de Tenerife",
