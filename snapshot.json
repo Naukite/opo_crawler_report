@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "runAt": "2026-12-15T02:20:52.092Z",
+  "runAt": "2026-12-15T21:57:04.609Z",
   "sources": [
     {
       "source": "BOE 2026-12-15",
-      "documents": [],
-      "reliable": false
+      "reliable": true,
+      "documents": []
     },
     {
       "source": "BOC 2026-12-15",
@@ -244,13 +244,7 @@
     {
       "source": "Santa Cruz de Tenerife",
       "reliable": true,
-      "documents": [
-        {
-          "id": "a0047485154100a2611aa55170d418a2f194f0a1bb2ca324f6b029235c609e7a",
-          "title": "Proceso selectivo para la configuración de una Lista de Reserva de Ingeniero/a Informático/a, perteneciente a la Escala de Administración Especial, Subescala Técnica, Clase de Técnico/a Superior, Grupo de clasificación profesional A, Subgrupo A1, para el nombramiento como funcionarios/as interinos/as, ante razones expresamente justificadas de necesidad y urgencia",
-          "url": "https://sede.santacruzdetenerife.es/sede/publicaciones/empleo-publico/oposiciones-en-curso/o628"
-        }
-      ]
+      "documents": []
     },
     {
       "source": "Santa Úrsula",
