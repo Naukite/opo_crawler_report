@@ -1,11 +1,17 @@
 {
   "version": 2,
-  "runAt": "2026-12-17T01:30:50.124Z",
+  "runAt": "2026-12-17T08:41:03.747Z",
   "sources": [
     {
       "source": "BOE 2026-12-17",
-      "documents": [],
-      "reliable": false
+      "reliable": true,
+      "documents": [
+        {
+          "id": "084f199c99b08bf5b56396c2e57ba9db60b2a13d507d3206f27e3216d57a4b94",
+          "title": "Resolución de 2 de diciembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo para acceso, por promoción interna, a la condición de personal estatutario fijo en plazas de la categoría de Técnico/a Titulado Superior en Informática de las Instituciones Sanitarias.",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26431"
+        }
+      ]
     },
     {
       "source": "BOC 2026-12-17",
