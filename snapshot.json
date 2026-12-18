@@ -1,27 +1,27 @@
 {
   "version": 2,
-  "runAt": "2026-12-17T20:41:29.376Z",
+  "runAt": "2026-12-18T00:51:41.363Z",
   "sources": [
     {
-      "source": "BOE 2026-12-17",
-      "reliable": true,
-      "documents": [
-        {
-          "id": "084f199c99b08bf5b56396c2e57ba9db60b2a13d507d3206f27e3216d57a4b94",
-          "title": "Resolución de 2 de diciembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo para acceso, por promoción interna, a la condición de personal estatutario fijo en plazas de la categoría de Técnico/a Titulado Superior en Informática de las Instituciones Sanitarias.",
-          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26431"
-        }
-      ]
+      "source": "BOE 2026-12-18",
+      "documents": [],
+      "reliable": false
     },
     {
-      "source": "BOC 2026-12-17",
+      "source": "BOC 2026-12-18",
       "reliable": true,
       "documents": []
     },
     {
-      "source": "BOP Santa Cruz 2026-12-17",
-      "documents": [],
-      "reliable": false
+      "source": "BOP Santa Cruz 2026-12-18",
+      "reliable": true,
+      "documents": [
+        {
+          "id": "346abea78b066798c204e5da1acdf764d0da0ae333585b8bd67cc0bd52dd79d5",
+          "title": "Anuncio relativo a la Resolución dictada por la Dirección General de Recursos Humanos con fecha 10 de diciembre de 2026, mediante el que se dispone la designación del Asesor Técnico Informático del Tribunal Calificador del proceso selectivo para la cobertura, mediante funcionario/a de carrera, de una plaza de Ingeniero/a Técnico/a Agrícola, Escala de Administración Especial, Subescala Técnica, Clase de Técnicos/as Medios/as, Grupo de Clasificación Profesional A, Subgrupo A2, del Ayuntamiento de Santa Cruz de Tenerife, incluidas en la Oferta de Empleo Público del ejercicio 2023",
+          "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/18-12-26/18-12-26.pdf"
+        }
+      ]
     },
     {
       "source": "Cabildo Insular de Tenerife",
@@ -380,6 +380,12 @@
       "title": "Resolución de 30 de octubre de 2026, de la Universidad Europea de Valencia, por la que se publica el plan de estudios de Graduado o Graduada en Ingeniería Informática.",
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26006",
       "source": "BOE 2026-12-10"
+    },
+    {
+      "id": "346abea78b066798c204e5da1acdf764d0da0ae333585b8bd67cc0bd52dd79d5",
+      "title": "Anuncio relativo a la Resolución dictada por la Dirección General de Recursos Humanos con fecha 10 de diciembre de 2026, mediante el que se dispone la designación del Asesor Técnico Informático del Tribunal Calificador del proceso selectivo para la cobertura, mediante funcionario/a de carrera, de una plaza de Ingeniero/a Técnico/a Agrícola, Escala de Administración Especial, Subescala Técnica, Clase de Técnicos/as Medios/as, Grupo de Clasificación Profesional A, Subgrupo A2, del Ayuntamiento de Santa Cruz de Tenerife, incluidas en la Oferta de Empleo Público del ejercicio 2023",
+      "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/18-12-26/18-12-26.pdf",
+      "source": "BOP Santa Cruz 2026-12-18"
     }
   ]
 }
