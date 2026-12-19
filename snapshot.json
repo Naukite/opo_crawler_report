@@ -1,27 +1,21 @@
 {
   "version": 2,
-  "runAt": "2026-12-18T22:57:28.427Z",
+  "runAt": "2026-12-19T02:25:28.287Z",
   "sources": [
     {
-      "source": "BOE 2026-12-18",
+      "source": "BOE 2026-12-19",
+      "documents": [],
+      "reliable": false
+    },
+    {
+      "source": "BOC 2026-12-19",
       "reliable": true,
       "documents": []
     },
     {
-      "source": "BOC 2026-12-18",
-      "reliable": true,
-      "documents": []
-    },
-    {
-      "source": "BOP Santa Cruz 2026-12-18",
-      "reliable": true,
-      "documents": [
-        {
-          "id": "346abea78b066798c204e5da1acdf764d0da0ae333585b8bd67cc0bd52dd79d5",
-          "title": "Anuncio relativo a la Resolución dictada por la Dirección General de Recursos Humanos con fecha 10 de diciembre de 2026, mediante el que se dispone la designación del Asesor Técnico Informático del Tribunal Calificador del proceso selectivo para la cobertura, mediante funcionario/a de carrera, de una plaza de Ingeniero/a Técnico/a Agrícola, Escala de Administración Especial, Subescala Técnica, Clase de Técnicos/as Medios/as, Grupo de Clasificación Profesional A, Subgrupo A2, del Ayuntamiento de Santa Cruz de Tenerife, incluidas en la Oferta de Empleo Público del ejercicio 2023",
-          "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/18-12-26/18-12-26.pdf"
-        }
-      ]
+      "source": "BOP Santa Cruz 2026-12-19",
+      "documents": [],
+      "reliable": false
     },
     {
       "source": "Cabildo Insular de Tenerife",
