@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "runAt": "2026-12-19T23:15:27.897Z",
+  "runAt": "2026-12-20T02:03:43.909Z",
   "sources": [
     {
-      "source": "BOE 2026-12-19",
+      "source": "BOE 2026-12-20",
+      "documents": [],
+      "reliable": false
+    },
+    {
+      "source": "BOC 2026-12-20",
       "reliable": true,
       "documents": []
     },
     {
-      "source": "BOC 2026-12-19",
-      "reliable": true,
-      "documents": []
-    },
-    {
-      "source": "BOP Santa Cruz 2026-12-19",
+      "source": "BOP Santa Cruz 2026-12-20",
       "documents": [],
       "reliable": false
     },
