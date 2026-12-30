@@ -1,21 +1,27 @@
 {
   "version": 2,
-  "runAt": "2026-12-29T20:54:51.028Z",
+  "runAt": "2026-12-30T02:01:17.758Z",
   "sources": [
     {
-      "source": "BOE 2026-12-29",
-      "reliable": true,
-      "documents": []
-    },
-    {
-      "source": "BOC 2026-12-29",
-      "reliable": true,
-      "documents": []
-    },
-    {
-      "source": "BOP Santa Cruz 2026-12-29",
+      "source": "BOE 2026-12-30",
       "documents": [],
       "reliable": false
+    },
+    {
+      "source": "BOC 2026-12-30",
+      "reliable": true,
+      "documents": []
+    },
+    {
+      "source": "BOP Santa Cruz 2026-12-30",
+      "reliable": true,
+      "documents": [
+        {
+          "id": "2ad2284a4995dd0e6980a4fcfe702e3d1f830b425eaa6f7c61e89b0079fbc5cf",
+          "title": "Anuncio relativo a nombramiento como funcionario de carrera, Ingeniero Técnico Informático del Ayuntamiento de El Rosario",
+          "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/30-12-26/30-12-26.pdf"
+        }
+      ]
     },
     {
       "source": "Cabildo Insular de Tenerife",
@@ -380,6 +386,12 @@
       "title": "Anuncio relativo a la Resolución dictada por la Dirección General de Recursos Humanos con fecha 10 de diciembre de 2026, mediante el que se dispone la designación del Asesor Técnico Informático del Tribunal Calificador del proceso selectivo para la cobertura, mediante funcionario/a de carrera, de una plaza de Ingeniero/a Técnico/a Agrícola, Escala de Administración Especial, Subescala Técnica, Clase de Técnicos/as Medios/as, Grupo de Clasificación Profesional A, Subgrupo A2, del Ayuntamiento de Santa Cruz de Tenerife, incluidas en la Oferta de Empleo Público del ejercicio 2023",
       "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/18-12-26/18-12-26.pdf",
       "source": "BOP Santa Cruz 2026-12-18"
+    },
+    {
+      "id": "2ad2284a4995dd0e6980a4fcfe702e3d1f830b425eaa6f7c61e89b0079fbc5cf",
+      "title": "Anuncio relativo a nombramiento como funcionario de carrera, Ingeniero Técnico Informático del Ayuntamiento de El Rosario",
+      "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/30-12-26/30-12-26.pdf",
+      "source": "BOP Santa Cruz 2026-12-30"
     }
   ]
 }
