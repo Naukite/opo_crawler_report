@@ -1,27 +1,27 @@
 {
   "version": 2,
-  "runAt": "2026-12-30T23:52:22.075Z",
+  "runAt": "2026-12-31T06:59:18.889Z",
   "sources": [
     {
-      "source": "BOE 2026-12-30",
-      "reliable": true,
-      "documents": []
-    },
-    {
-      "source": "BOC 2026-12-30",
-      "reliable": true,
-      "documents": []
-    },
-    {
-      "source": "BOP Santa Cruz 2026-12-30",
+      "source": "BOE 2026-12-31",
       "reliable": true,
       "documents": [
         {
-          "id": "2ad2284a4995dd0e6980a4fcfe702e3d1f830b425eaa6f7c61e89b0079fbc5cf",
-          "title": "Anuncio relativo a nombramiento como funcionario de carrera, Ingeniero Técnico Informático del Ayuntamiento de El Rosario",
-          "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/30-12-26/30-12-26.pdf"
+          "id": "c6a3a1ca9e2ca45d8f5277c24f520eebbad6e7ab406150b1b55605ff24505168",
+          "title": "Resolución de 21 de diciembre de 2026, de la Secretaría de Estado de Función Pública, por la que, en ejecución de sentencia, se nombra personal funcionario de carrera, por el sistema general de acceso libre, del Cuerpo Superior de Sistemas y Tecnologías de la Información de la Administración del Estado, a don Íñigo Apellániz Cengotitabengoa.",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27608"
         }
       ]
+    },
+    {
+      "source": "BOC 2026-12-31",
+      "reliable": true,
+      "documents": []
+    },
+    {
+      "source": "BOP Santa Cruz 2026-12-31",
+      "reliable": true,
+      "documents": []
     },
     {
       "source": "Cabildo Insular de Tenerife",
@@ -392,6 +392,12 @@
       "title": "Anuncio relativo a nombramiento como funcionario de carrera, Ingeniero Técnico Informático del Ayuntamiento de El Rosario",
       "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/30-12-26/30-12-26.pdf",
       "source": "BOP Santa Cruz 2026-12-30"
+    },
+    {
+      "id": "c6a3a1ca9e2ca45d8f5277c24f520eebbad6e7ab406150b1b55605ff24505168",
+      "title": "Resolución de 21 de diciembre de 2026, de la Secretaría de Estado de Función Pública, por la que, en ejecución de sentencia, se nombra personal funcionario de carrera, por el sistema general de acceso libre, del Cuerpo Superior de Sistemas y Tecnologías de la Información de la Administración del Estado, a don Íñigo Apellániz Cengotitabengoa.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27608",
+      "source": "BOE 2026-12-31"
     }
   ]
 }
